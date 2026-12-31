@@ -41,6 +41,7 @@ g++ -std=c++17 -Wall 01-beginner/1018.cpp -o solution
 | 1018 | [Banknotes](https://judge.beecrowd.com/en/problems/view/1018) | Beginner | integer division and modulo, greedy |
 | 1019 | [Time Conversion](https://judge.beecrowd.com/en/problems/view/1019) | Beginner | integer division and modulo |
 | 1022 | [TDA Rational](https://judge.beecrowd.com/en/problems/view/1022) | Data Structures and libraries | fraction operations, GCD (Euclid) |
+| 1069 | [Diamonds and Sand](https://judge.beecrowd.com/en/problems/view/1069) | Data Structures and Libraries | counter as a simple stack (LIFO) |
 
 ## Commit convention
 
